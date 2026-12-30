@@ -7,6 +7,6 @@
 #
 # Example:   download = https://example.com/DashDark.zip
 
-download =
-version =
+download = https://drive.google.com/drive/folders/1GajoU6pBWD_XpQEX_va1Geuk7Hzp_Xli?usp=sharing
+version = DarkDash 6.4
 premium =
