@@ -1,0 +1,12 @@
+# The links of the website. Change them whenever you like.
+# Put the link behind the = and save. Lines that start with # are ignored.
+#
+#   download   the link of the Download button
+#   version    what the button shows, for example: DashDark 1.1 (can stay empty)
+#   premium    where people get a code. As long as it is empty, that button isn't there
+#
+# Example:   download = https://example.com/DashDark.zip
+
+download =
+version =
+premium =
